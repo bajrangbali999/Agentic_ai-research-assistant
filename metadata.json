@@ -1,0 +1,6 @@
+{
+  "name": "AI Research Assistant \u2013 Automated Information Search Agent",
+  "description": "An agentic AI research platform that plans search queries, retrieves real-time web sources via Tavily, filters and deduplicates evidence, and synthesizes cited answers using Groq.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
